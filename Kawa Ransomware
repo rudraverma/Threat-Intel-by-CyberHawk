@@ -1,0 +1,34 @@
+≡ƒÆíKAWA4096 INTEL
+=================
+≡ƒôîA new Ransomware Group emerged with Akira Themed DLS Site found
+≡ƒôîNo dedicated Victim Panel for contact
+≡ƒôîOnly 4GB data is leaked, but claimed as 53GB of a US Media Company on their DLS
+≡ƒôîVictim Names are masked, which is a similar approach adopted by RA World Group earlier
+≡ƒôî5 Victims are listed, 1 is from Germany ≡ƒç⌐≡ƒç¬ and rest are from the ≡ƒç║≡ƒç╕
+≡ƒôîFile Listing saved in same DLS, however data leak is stored in another TOR Domain Server
+≡ƒôîBoth TOR Domains are Vanity Domains as the Domain Name starts with "kawasa"
+≡ƒôîCamellia Encryption in Kawa Sample is not widely seen, previously seen on the Linux Variant of Akira Ransomware
+
+DLS: kawasa2qo7345dt7ogxmx7qmn6z2hnwaoi3h5aeosupozkddqwp6lqqd.onion
+File Server: kawasax2yghpkcxx5d5fegnjoucwxnjpxcxpfh2vjfx7drj66pnwl3ad.onion
+
+MD5
+c3ce46d40b2893e30bf00fce72c2e1fa
+64756bf452baa4da411e3a835c08d884 
+
+
+Technical Details
+=================
+≡ƒôîRansom Note: Restore-My-file-Kavva.txt
+≡ƒôîMutex: SAY_HI_2025
+≡ƒôîEncrypt Data using: Curve25519, RC4 PRGA, chaskey, blowfish, Salsa20 or ChaCha, Camellia
+≡ƒôîEncode Data using: XOR, Base64, ADD XOR SUB operations
+≡ƒôîEncrypt or Decrypt via WinCrypt
+≡ƒôîUses QuickLZ for Data Decompression
+≡ƒôîHash data using: murmur3, SHA224
+≡ƒôîCreate new key via CryptAcquireContext
+≡ƒôîAuthenticate HMAC
+≡ƒôîGenerate random numbers via WinAPI
+
+Email: kawa4096@onionmail.org
+TOX: 6A340207246B47E37F6D094D2236E5C6242B6E4461EEF8021FED2C9855240C3E11AEE886FAAF

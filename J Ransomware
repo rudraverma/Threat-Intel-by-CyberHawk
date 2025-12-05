@@ -1,0 +1,52 @@
+INTEL≡ƒöì
+=======
+≡ƒôîTargets both Windows and Linux
+≡ƒÆíMost of the executables are sized at 1.25 MB like Akira
+≡ƒôîAs per their DLS, they are active since February 2025
+≡ƒÆíNo victims are found to be Cross-Claimed by other groups
+≡ƒôîCurrently there are about 31 Victims (as of August 2025)
+≡ƒôîVictims: ≡ƒçª≡ƒç╖(2),≡ƒç½≡ƒç╖ ≡ƒç¬≡ƒç╕ ≡ƒç«≡ƒç│ ≡ƒçº≡ƒç╖(2),≡ƒçª≡ƒç║ ≡ƒç║≡ƒç╕(2),≡ƒç▒≡ƒç║ ≡ƒç╗≡ƒç│ ≡ƒç⌐≡ƒç¬ ≡ƒç¿≡ƒç│
+≡ƒôîTheir DLS is hosted with nginx/1.26.3
+≡ƒôîNegotiation Site is hosted with nginx/1.27.5
+≡ƒÆíPath is set as: C:\Users\root\Desktop\Trojan\locker\target\x86_64-pc-windows-msvc\release\deps\crypt.pdb
+≡ƒÆíBabuk Ransomware also spotted to be used the same path previously
+≡ƒÆíObserved samples are compiled in Rust and only 1 sample was compiled with both Rust and Borland Delphi
+≡ƒÆíMost of the samples are compiled with Rust, using Clap Parser
+≡ƒÆíOn 4th July 2025, the group had started a Surface Site titled "JTOR" to host the victim leaks and also added a new TOX ID for communication
+≡ƒÆíThe leaks on surface web are powered using Caddy Server
+≡ƒôîAll the leaks are also made available via Torrent (P2P File Share)
+≡ƒÆíWindows Host Name used: WIN-AQ7G0H1TG6O running on Windows 10, Windows Server 2016
+≡ƒôîData Encryption: Curve25519, RC4 PRGA
+≡ƒôîData Encoding: XOR, Base64
+≡ƒôîHashing: Murmur3
+ 
+
+
+URL
+===
+https://share.jtor.xyz/
+jtor.xyz
+
+Onion Domains
+=============
+twniiyed6mydtbe64i5mdl56nihl7atfaqtpww6gqyaiohgc75apzpad.onion
+w4d5aqmdxkcsc2xwcz7w7jo6wdmvmakgy3y6mfmdtzmyvxe77cjkfbad.onion
+
+IP ADDRESS
+==========
+80.85.141.8 ≡ƒç│≡ƒç▒
+185.80.234.130 ≡ƒç│≡ƒç▒
+2001:0:2851:782c:cf2:124a:afaa:72f7
+Host Name: WIN-AQ7G0H1TG6O
+
+TOX: 3F9AAB623435B4E141DC92D667DD7E366521654645A792FF942C2A143D07DF0269E626561A7F
+
+
+MD5
+===
+d69ebd183b2e0072c396e55503d5ede7
+aa63680c9b15034463d46847e7534975
+f0f300206af1eed81b7b74357df437da
+538f8b4fbe62595021ffa36682bf518f
+aeb06e5cdd5da2bc5259516fb738ac78
+2238997aec239bb5ebd7589f754bf606

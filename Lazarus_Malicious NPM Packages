@@ -1,0 +1,102 @@
+NOTE: This is an extensive research on https://socket.dev/blog/lazarus-expands-malicious-npm-campaign-11-new-packages-add-malware-loaders-and-bitbucket
+DATE: APRIL 2025
+
+≡ƒÆíINTEL
+========
+≡ƒôîThis is an extension of Marstech Campaign, hence few indicators might have intermingled with Marstech Campaign
+≡ƒôîOut of 3 Command-Control Servers, 2 are hosted with ROUTERHOSTING
+≡ƒôîAnother C2 is hosted with STARK INDUSTRIES
+≡ƒôî2 Hostnames found are:- WINDOWS-US-LAS0 and WIN-BS656MOF35Q
+≡ƒôîOne of the Hostname is identified to be used by BlackBasta Ransomware Group
+
+IP Addresses
+============
+45.61.151.71 ≡ƒç║≡ƒç╕
+144.172.87.27 ≡ƒç▒≡ƒç║
+185.153.182.241 ≡ƒç¿≡ƒç╛
+107.189.16.122 ≡ƒç│≡ƒç▒
+10.10.51.212 Pvt
+185.235.241.208 ≡ƒç▓≡ƒç⌐
+94.232.247.192 ≡ƒç▓≡ƒç⌐
+172.86.80.145 ≡ƒç╕≡ƒç¼
+144.172.97.7 ≡ƒç║≡ƒç╕
+94.131.97.195 ≡ƒç¿≡ƒç┐
+45.61.150.31 ≡ƒç║≡ƒç╕
+172.86.84.38 ≡ƒç║≡ƒç╕
+107.189.20.152 ≡ƒç│≡ƒç▒
+107.189.25.109 ≡ƒç│≡ƒç▒
+144.172.96.80 ≡ƒç║≡ƒç╕
+45.128.52.14 ≡ƒç¿≡ƒç╛
+5.253.43.122 ≡ƒç«≡ƒç╣
+
+URLs
+====
+http://45.61.151.71/keys 
+http://45.61.151.71/payload/9/903 
+http://45.61.151.71/payload/9/904
+
+MD5
+===
+ce62c3af15d3edc882f3f1daaddbfafc
+085e4b56b671e2ddc9d15189a4ea5706
+e6691b7ad98c62cb2d6758f0479b54e8
+0213a5f72b3ee29a25af64e2ebe7b647
+f46150e9b2c107c4d9a2b2574c7df5b8
+9f99aa9c1419e0278201af779f2bb592
+21e5fc4531031ac7cf7104657aa22cb1
+6ed0c7c02dd5d193f870a86eae3be5ce
+11ec0c3634172590ada7a56200925db5
+f9abf8feb7eb47583990d3120bf2fb20
+e66ee37b29fad9831b29203ffd949d36
+6e7bd31e25d4c4dbb29d30d87861cf4c
+51a3b1ed9a7b443a1b94ce93069eb8f3
+4e6b0bb98e6240322c289e59a495c851
+f39a9d40772e171bf18ca694e1f28a56
+88b58965b495787c88b0f8bea54a047d
+f04fccd42ed7f3e56794fcd410de1057
+1f992a3bb237a94fe4ec3d482eae7096
+7d7d0e4dba9040ea6359d0403b467d67
+27617844f82a4922071537571b425ef8
+6bdd6165c45cc0ee296db5b31fb2009a
+e779b870b609ed9e2f3db3130d8c38e9
+9cdda0c5d5f456ab98ecd7f4855e839b
+06de69b656c6e1a8d90d59c37d5865e2
+61b7946c49e26ce5053835562a7e5661
+d7e7f7a702cefe2f8b39938871617c59
+e4df4d31cedaa9dd0aaecf0e5a4010f1
+707304726d9faef7fd8e57a986f50c1b
+8a20ac65aace7fa8a9b52b41455e61c7
+3c09174f8f30476900622e5c5d6496dd
+e893884274762962a4daa836602a9b9f
+79dd5e6d9fa7ce54df329de869e4fb91
+5303122f7f613c6a403a7f490a1005f2
+ae102489e3ef1be7de09b174f3641e3a
+6b5023f956ce94a6dc0c76e3228550b6
+19cfe29683ad3183cd868ed4850359aa
+f6c95f632c3a9f744941701c3e0638e2
+41df43928df0a409d441ef9448039725
+5144224cc87dcf4320cd32b24fe62fee
+11670df2d595310c83c78bcbc7816dee
+23da7c7b7bc6b443d7f427e6c46a52ab
+5ae7c48cea736d62f14166a69fad83b5
+3ce6625364864a6f51641e584523b964
+27a56510e6cebf971ec7549faf3cbc70
+05db292ddbc354cbf62b1be5ab7e3a58
+fe1ac7a63c712432fd74e387f0c9b6eb
+e1bf05955057ed9ecafcb566cbe9504c
+4e5f178f790d78f20d489403b15efbb0
+7b71dca5f4b634b6c4bac1f936fae3ef
+12e6e350d8a3ac7636290802356d671c
+63ad87576d9d240fda5297e0cea45542
+bbcc84c232237ba0742322b615519dc8
+a55fc94d08e567a0392dd82ee3fdc9f0
+67961d30a900537dec197145a25b4876
+4efd40a6e2661474283c09798ab4fc31
+cc5dc8601ed9d0aebfed66e4b185d1bd
+e6d8eefbe4e9aceaa240184a9b435b6f
+
+
+Hostnames
+=========
+WINDOWS-US-LAS0
+WIN-BS656MOF35Q

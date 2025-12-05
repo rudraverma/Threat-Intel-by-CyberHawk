@@ -1,0 +1,88 @@
+NITROGEN INTEL
+==============
+≡ƒôîNitrogen Ransomware became active in October 2024
+≡ƒôîAppends the extension .nba after encryption
+≡ƒôîTargeted: ≡ƒç║≡ƒç╕ ≡ƒç¿≡ƒçª ≡ƒç«≡ƒç╣ ≡ƒç⌐≡ƒç¬ ≡ƒç½≡ƒç╖ ≡ƒç╡≡ƒç╣
+≡ƒôîIndustries: Manufacturing, Construction, Retail, Banking, Hospitality, Service, Gaming
+≡ƒôîPublished 25 Victims (April 2025)
+≡ƒÆíSample files are uploaded to MEGA and URLs are passed to client on their Chat Panel
+≡ƒÆíStandard Ransom Demand: Γé¼200.000
+≡ƒÆíClaims to perform DDoS Attack if not paid
+≡ƒÆíDedicated Leak Onion Domains for each victim
+≡ƒÆíUpon the Code-Scan, there is a 39.4% code match with AwfulRobber Ransomware with 15.76% Code Match with Cactus Ransomware
+≡ƒÆíJust like Lockbit, they themself call "NitrogenSupp" on Twitter
+≡ƒÆíThe new sample observed in late May 2025; is found that the creation time has been tampered to 19th June 1992; which is a Modus Operandi of VanHelsing Ransomware Group and J Ransomware Group
+≡ƒÆíFound first Linux file on 27th May 2025
+
+MD5
+===
+d5aa41e1c40dd5fea93db920292829ba
+e2117bc07b94af5db09d1e8139b9774a
+a90c3969bcd05e191205da92fd43c88f
+67bc6e3b82515dffeb04328c7f8a1322
+97c636d3ec31cd21e118284c4c92e5bb 
+ad61b949f2c3d8a8936305da847f2ab6 
+150a0d59b5c6e86985b3315e1aaa103e
+e14d7baf640bfb479e186d0281a27179
+7482d1cece44511ee978f8d418040867
+88826c773788a68300b0dd78a92af12a
+3dbd3c04b1acab0b70546e48d39247b7
+1b637a43abca552acaee11c01913db18
+834d94cf35d9417aa93a5cb350a756e9
+7e043d880dcf7889c6767ab97764769c
+3139c8e0d0dd9683ebfecdb2e4f1b6bb
+a9297a8acbee74ba0169333ee38be2ef
+6d8f70bda63f1ced222715dbf92a025a 
+31df49092ddf396610481e390f663671
+f65a194814d4e0b8fdcf74f523e06ddf
+b58538519a98938aace17451f14007f6
+
+
+TOR LINKS
+=========
+nitrogenczslprh3xyw6lh5xyjvmsz7ciljoqxxknd7uymkfetfhgvqd.onion: DLS
+bf7dw4n6zne6rbgjlpcsidphpk753nkyubipkym5t4pntgfyb6clw2qd.onion: Chat Panel
+xqsdbtrtmufdyiqnkrkvosec4gqappf2egcptzqppjtqdevsoadakyqd.onion: Chat Panel
+gjendw2d6oqjs6nxnwwuc6khpa5g5gzp7pyuiwzamalzzzk6vomm7xid.onion: Chat Panel
+
+
+File Servers
+============
+yqiaekirp7n7fkp3bwx2nfxm6zohhaa3ct5xvdqsxsanxqqwoyltb6id.onion
+55gqddfwtzfcuxwgoz746tas2djoiai4lbjvc36kq55prehyvedee3qd.onion
+6lrsxvqscxtznb4fhux5u3vbslbanxjzxzgtokjtfwaitxe4pfgfebad.onion
+4fklgnaegkdpfgaa3rxr3x4xujq4yi6dcuumxikrquzar2m3meiqxwad.onion
+zvdlza5tjyl33mbx4k7w7t25ve6e5c3ve3nmfwqlygl6ww6s4lmsu4ad.onion
+7o4vytbuk42nuucim5idwgsg3zqkocpllqpykmrdk6zvs75ne7iwgmad.onion
+nxarphaf35qp2uuosaq54m3a2s5kt4svpcv56mvz6r7xy6na7uo5ypyd.onion
+bxi2cepk57dy3uhgwqd6dri6jtuqe7btay225rn6xkvvgnp2cvjvowqd.onion
+2idvzxbwvzbxhuniw7kfaimcvtqazmn7nmuw7codg65cshwwsvnpz7id.onion
+wjwbqeuni4zslbm4cduvo7uwyo653k4gdx2x4irj4zkrwyerksdcxryd.onion
+whdoefodpz4jjpwr5imipdntkh6kdbjazhx2zvdhcbmrtuxs6f3iwnid.onion
+6stzturcvnli6ilm6f6vweiymchi6lboc62u7ive2q7hn5hbbbauvgid.onion
+6blfnoe24tfpal2kmacphkjmzph3oghjdznsgkf23lmvjqbtgrmedpid.onion
+5xmd7pwpk4flmz5o2hbyndpkles5klmwbpxbw4jitzjnbhn4wkdktvad.onion
+vkl3xfkp2vtpdzk7ohock3w2oiwwtvgnwbwvurrqafh5nhw23h43dbid.onion
+awrfq7pjydfp3hwbsun6ltxrrzths5ztgxj7i7ybx7twjrdvzvxkgwad.onion
+z4tonbkjybcllsvd45smpkqkk5uaspmlnvmysrkxt37wuudijvp7k2id.onion
+jzl4bylm4bng2zgmeqw3lx6bcbxzb2hulicxneuosq26sshnitrcvcad.onion
+2u6njk55okdxvrup5feu3wbhyxvlqla7yuj2oz3xkzz27yzc66vcirqd.onion
+sqnnhgqr4iiwnkaih6vspyxmebz2vvjv3uybmjdynw6sne5plilunhyd.onion
+67hvtslok5a4cwjxfmidbgbunsvckypf2dwkpxg3y2sabar5b4jidmyd.onion
+hzyp7n436ecwo73xvrgnf5wmbjewszwut4h6vz4fu6f2oqd5zfcd7sad.onion
+6a5ib4udgwlkyl3zzeyenedcb7d33j2vq7egpqykr5457uiskeu6zjad.onion
+h4x3ic7ojxau5nxb2sr37spsgfkxywrs3gxls3aakqw6jkki7nlzwwqd.onion
+44yr5rtuool2sewjjmuyhdszvf4jqx5ayr3t2u662lwzayldrjd55bqd.onion
+
+TOX
+===
+088B7708F2C1557B6023B1102FFC5C36C023FF4883CB073F26A33B73832C9268993ED58B817E
+C1DD64D0994AEAA297225CD94D1A6842819C74319A85350913AB9A82678C001EB09B71214D66
+46CA5EEC55A16767B7F8293DB18F753D1BF60C536747EFD115035DDA40948427E1DDFD107F03
+620C7A54EC212FB482A684BA74381C3623CCE4D0E27FAE348688F65E0F0F6B6A149790D1AE7D
+56DC0210518A3813A1697B35429AA4A6889E5F8010B4284095493F11A87C230776AEE20C5B5E
+9E95D4A886F6678290331E41FED1C9C41C48554905087DEA05E78C8254905C0CB5B705141297
+2B0F3EA19C974E8537A76BE88A6ED605995AE76C919988C017744CEF50AA04436029BAB57519
+9FE547648F3CCF922C790A06F9673A203FAA2A141F6BD42EDC27FB1B0BBBF522AF58D5950084
+F479EE63334C9D2D15D92968E757B9905417D35A4804AAA9A86FFB74704AD83A55A233812EA5
+2E3FA2617E6992E79694AA7DE435E1211358858A039523F50DE5623E2DA7665B98C96AB539C4

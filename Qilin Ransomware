@@ -1,0 +1,181 @@
+≡ƒöìRESEARCH ARTICLE: https://theravenfile.com/2025/08/01/inside-qilin-ransomware-affiliates-panel/
+
+INTEL
+====
+≡ƒÜ¿FTP Server≡ƒôéof QILIN Ransomware found!
+
+ftp://dataShare:nX4aJxu3rYUMiLjCMtuJYTKS@85.209.11.49
+
+≡ƒôìIP: 85.209.11.49
+≡ƒôìLocation: ≡ƒç╖≡ƒç║
+≡ƒôîASN: Chang Way Tech
+≡ƒôìASN Location: HongKong ≡ƒç¡≡ƒç░
+≡ƒÆíWeb Server: IIS (FTP)
+≡ƒÆíRunning on: Windows Server 2019 with Windows 10
+≡ƒÆíHost Machine: WIN-LIVFRVQFMKO
+
+85.209.11.49
+============
+≡ƒôîPresence of Cobalt Strike, Vidar Stealer≡ƒöæ
+≡ƒôîUsed as Reverse Proxy for Cobalt Strike on attacks
+
+MARCH 2025 - UPDATE
+-------------------
+≡ƒÜ¿QILIN's FTP Migrated to a another less-Malicious Infrastructure
+=================================================================
+
+176.113.115.97 ≡ƒç¡≡ƒç░
+176.113.115.209 ≡ƒç¡≡ƒç░
+ASN: AS57678
+ftp://dataShare:nX4aJxu3rYUMiLjCMtuJYTKS@176.113.115.97
+ftp://dataShare:2bTWYKNn7aK7Rqp9mnv3@176.113.115.209
+
+MIGRATION UPDATE (JULY 2025)
+==============================
+185.196.10.52 ≡ƒç¼≡ƒçº
+ASN: AS42624 (Global-Data System IT Corporation)
+http://ftp://dataShare:2bTWYKNn7aK7Rqp9mnv3@185.196.10.19
+ftp://datashare:C}^SLA"5Vl?vX#R4tg^}
+hd3@185.196.10.52
+
+MIGRATION UPDATE (SEPT 2025)
+64.176.162.76 ≡ƒç«≡ƒç▒
+AS 20473 (AS-VULTR)
+ftp://datashare:ENqh0jBHKia2L22fxzivbhRL@64.176.162.76
+
+
+≡ƒôîAn FTP shift from Russian Server ≡ƒç╖≡ƒç║ to Hong Kong Server ≡ƒç¡≡ƒç░ observed in March 2024 by Qilin Ransomware Operators
+≡ƒôîThough the IP has not yet been recorded any abuse; the ASN is highly malicious with the presence of Vidar Stealer, Lumma Stealer, AsyncRAT, SystemBC, Amadey etc
+≡ƒôîPromotes Bearhost Bulletproof Servers
+≡ƒôîWikileaksv2 - Qilin's Surface blog registered with Red Bytes LLC, based in Russia
+≡ƒôîRed Bytes LLC was notably associated with SliverC2, Cobalt Strike previously and also used by Russian Hackers against US networks in 2020
+
+
+IOC
+===
+http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/
+wikileaks-v2.com
+wikileaks-v2.net
+wikileaksv2.com
+wikileaks2.site
+ftp://dataShare:nX4aJxu3rYUMiLjCMtuJYTKS@85.209.11.49 
+ftp://dataShare:2bTWYKNn7aK7Rqp9mnv3@188.119.66.189
+ftp://dataShare:nX4aJxu3rYUMiLjCMtuJYTKS@176.113.115.97
+ftp://dataShare:2bTWYKNn7aK7Rqp9mnv3@176.113.115.209
+http://ozsxj4hwxub7gio347ac7tyqqozvfioty37skqilzo2oqfs4cw2mgtyd.onion/ 
+http://24kckepr3tdbcomkimbov5nqv2alos6vmrmlxdr76lfmkgegukubctyd.onion
+http://wlh3dpptx2gt7nsxcor37a3kiyaiy6qwhdv7o6nl6iuniu5ycze5ydid.onion/blog
+http://kbsqoivihgdmwczmxkbovk7ss2dcynitwhhfu5yw725dboqo5kthfaad.onion/
+
+31.41.244.100
+85.209.11.49
+176.113.115.209
+176.113.115.97
+188.119.66.189
+216.158.229.74
+
+HOST NAME
+=========
+WIN-LIVFRVQFMKO
+WIN-8OA3CCQAE4D
+
+TOX ID: 7C35408411AEEBD53CDBCEBAB167D7B22F1E66614E89DFCB62EE835416F60E1BCD6995152B68
+
+MD5
+===
+2bb209ccfc5103eccab523c875050cfa
+a7e7d00d531cb7ca27d0f3bee448573f
+964c13b68dc6b6b918b66a9a10469d2a
+3b10127e65fa3e215d21e0a2e7fd32be
+d1c331c17ddd4abe0d53755461c1ec9a
+417ad60624345ef85e648038e18902ab
+b04e8ee43aba85fa5c585b9335c953c2
+59d756280b06cf113ca43abc0050edd5
+88bb86494cb9411a9692f9c8e67ed32c
+37155f0bca29ccd6b6d4f5b2bc42eb4d
+e01776ec67b9f1ae780c3e24ecc4bf06
+11d795baafa44b73766e850d13b8e254
+88630916b0c6633ca28c8896416a93ee
+dd42c3e017889c107a81da78d87dc8af
+1c4bea81c0da22badd9b7eab574c51cd
+ab05a1925fee8334a2114811d5283364
+64a590760fdbb84356544cc90ac3d50f
+2020979e080d7ac9c0403172573c7de8
+bed0f34673cc93560c17e3ab04ea5d19
+4a3f22021e4415e8211633fb3735a046
+6fc6164b3a08669992acad3764fb1922
+d309e3d77ed6a336eb3ad263ddf9db90
+575b26c1cc06609722f98e2beaed6a8a
+a6302fdb63e2244c1246a73a7d65d09e
+1bde76f3197123dcc2ecd0bfef567484
+ea1f8794c73b26724314e5356f1f4128
+9befad1d56d2bd8195813aea1f37f921
+9f510626c7327a7c2328bc5131726638
+08a2405cd32f044a69737e77454ee2da
+fdc6848dad660414bed9ad1b381cf6e3
+19ff6488a259d750ec18902fe75a713b
+4ea8adecc5bd45a76cc61430c560924f
+d6e7547ad7dfd1fbc62e8282aebcc391
+f588802958c35fe18eb87bc36651a3d1
+0d68a310f4265821900249bec89364c2
+53c8a4f0497929de4a5039b2c14bf426
+670fe8faaede4e2e033311fb662d2a4a
+f982da00c547913fd0ae7d0da0fc77e7
+9ea321b6a0f069caab7092cfe1cbbde0
+2f76a29d4e4292d7f29a29345717812c
+826a8e8c05983aa3a884d7abcfa473ac
+8ca5c9745e8a0e18167a9b932821645a
+5862f9fc9c9a0d766eba29eb4945f619
+3158a3849ea2695d6ec5aea6512fd030
+24a8fcd08d9e40d32929b57de9b15385
+996c394d0f6d6967df9542c52f6f4661
+420a2c53386678396f972f09cc7f3a5c
+5cffa3126b9effc279d32b2cf4ef2278
+348b0ce6af4698061678c8e92b4b2675
+144183a4217ae0914ba0c865858d07cd
+6f893b1cc5cf534c59eabe932c1bf21e
+b4a6152514919a637c22a58bea316fc7
+a7ab0969bf6641cd0c7228ae95f6d217
+e4c1add9f7606e3fa57976b908b4b375
+e7adc46e79fc8a44b986ef77dfb1f4c5
+2674ad25fabe97a9eb10dcdbd32e4c9d
+4171f567e0b1f60ab6bb82c85c391fc4
+eb8cbf0dfc4d5c9f6a9a92e3f9f64327
+6bef16999793f151cfb6012c34ca951c
+c716ff8dbcaf477aa386e4843fd79635
+5d9b5e2e48c3d32993a28526d99daa0e
+44b610e323a470613649bb183e7a4250
+a4247610f7194abfe4639868a2f7a446
+37aeb403ec4979626e2ec85380296439
+457b4eeb5b9090476ea52ceccdf63c0b
+aeace70c1d26d699c0221e9acd0a43b2
+8f946e4b90e434e2865449c212fe70c6
+dd475afd948cc22caa2a0f934d0aec52
+a9eaddd0ca6b06ff6c44b02ca9be1936
+f1dbe4e70de07fd3368915a29b376d1d
+1c0cb55d3a8d544ab0bd7d81d2985089
+deba77ce237a412331cda6c87cf62cdc
+9e4bb27199b9f8ef1c9efebe78703e06
+b9cb30b2bfc0618c676e998ea9430102
+227f14f4c3aa35b9fb279f52c73b2e1e
+22f86cec9a2f32d43673ffb8156eee4f
+c1b97db9b6cced29fcc4d75f342e9be4
+80dabe87dee2818816c1b8f79ddac79c
+586cea3284fe4763fa80fdf66a0ebfd6
+a5d8608c6bb4874880db60edcd90bbc6
+f3b531e3c02bf043db87ee26b1fdd6cd
+d96b417144fc484cdb1e6430e6884b08
+0b58f36ecbdaf37a7669a9a52d363849
+1b41cdb5d2a98222bf33e36255b5169f
+119856ec134acc86ef76044cbf291f54
+f8459cec16c4c15d2ea9aee99c398f73
+9ebd4482171000ba6d4a2da22200c40d
+e8cd96c3d7f5a99f2ed2c39e23f8355b
+0d70b3825647082d779987f2772bd219
+9394e505be0e7a274cd7431abd53aef1
+c8d43c18b4b451e1722ebb0adbd924b5
+7ba4c93c6142fd6b1b0c34f92deda07a
+a74c5f1022edb72d1cb39381664809b5
+e4814c8dc3d6d83ecb0ed32bf1d6f593
+daec53d5a033d22b522d9fa3973ece16
+
